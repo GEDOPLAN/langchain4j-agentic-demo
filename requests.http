@@ -1,0 +1,21 @@
+# curl -X POST -H 'Content-Type: text/plain' -d 'Where is order 4712? And how often should I descale my machine?' localhost:8080/aiservice
+POST localhost:8080/aiservice
+Content-Type: text/plain
+
+Where is order 4712? And how often should I descale my machine?
+
+###
+# curl -X POST -H 'Content-Type: text/plain' -d 'Where is order 4712? And how often should I descale my machine?' localhost:8080/agentic/workflow
+POST localhost:8080/agentic/workflow
+Content-Type: text/plain
+
+Where is order 4712? And how often should I descale my machine?
+
+###
+# curl -X POST -H 'Content-Type: text/plain' -d 'Where is order 4712? And how often should I descale my machine?' localhost:8080/agentic/supervisor
+POST localhost:8080/agentic/supervisor
+Content-Type: text/plain
+
+Where is order 4712? And how often should I descale my machine?
+
+###
